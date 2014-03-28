@@ -83,7 +83,7 @@ sudo nano /private/etc/hosts
 ```
 Add the following line:
 ```bash
-127.0.0.1 testsite.local
+127.0.0.1 site.local
 ```
 
 ## Theming
