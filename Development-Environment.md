@@ -33,6 +33,10 @@ Or install [MAMP](http://www.mamp.info/en/).
 ```bash
 brew install php55-xdebug
 ```
+#### Drupal Code Sniffer
+```bash
+brew install drupal-code-sniffer
+```
 ####Ruby
 TODO:
 
@@ -80,6 +84,6 @@ TODO:
 ## PHPStorm Configuration
 Install [Drupal hook autocompletion](https://drupal.org/project/phpstorm-templates)
 
-TODO: Install Drupal flavored PHP Code Sniffer via Homebrew.
+TODO: Set up PHP Code Sniffer.
 
 TODO: Set up code style settings.
