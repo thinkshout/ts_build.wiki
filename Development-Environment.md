@@ -5,22 +5,34 @@
 ## Development Environment Set Up
 
 #### Homebrew
-`ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"`
+```bash
+ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"`
+```
 #### Git
-`brew install git`
+```bash
+brew install git
+```
 #### Drush
-`brew install drush`
+```bash
+brew install drush
+```
 #### Composer
-`brew install composer`
+```bash
+brew install composer
+```
 #### LAMP
-`brew install php55`
-
-`brew install mysql`
+```bash
+brew install php55
+```
+```bash
+brew install mysql
+```
 
 Or install [MAMP](http://www.mamp.info/en/).
 #### Xdebug
-`brew install php55-xdebug`
-
+```bash
+brew install php55-xdebug
+```
 ####Ruby
 TODO:
 
