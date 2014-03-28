@@ -1,6 +1,6 @@
-* [Development Environment Set Up](#Development-Environment-Set-Up)
-* [Software](#Software)
-* [PHPStorm Configuration](#PHPStorm-Configuration)
+* [Development Environment Set Up](#development-environment-set-up)
+* [Software](#software)
+* [PHPStorm Configuration](#phpstorm-configuration)
 
 ## Development Environment Set Up
 
@@ -14,6 +14,7 @@
 `brew install composer`
 #### LAMP
 `brew install php55`
+
 `brew install mysql`
 
 Or install [MAMP](http://www.mamp.info/en/).
@@ -22,21 +23,28 @@ Or install [MAMP](http://www.mamp.info/en/).
 
 ####Ruby
 TODO:
+
   Optional Ruby stack, needed for Jekyll and Compass
+
   Ruby via RVM or RBENV.
+
   brew install rbenv
+
   or maybe RVM, but RBENV installs cleanly with Homebrew.
+
   Set ruby version to 2.0.0p247
+
   Gem install bundler
+
   Gem install compass
+
   brew install node
 
 ## Software
 
 #### Editors
 ##### [PHPStorm](http://www.jetbrains.com/phpstorm/)
-  Preferred IDE. Get license from Lev.
-  Also get [Drupal hook autocompletion](https://drupal.org/project/phpstorm-templates)
+  Preferred IDE for PHP development.
 ##### [TextMate](http://macromates.com/)
   Text editor with handy MarkDown preview.
 ##### [Sublime Text](http://www.sublimetext.com/)
@@ -58,5 +66,8 @@ TODO:
 ##### [Firefox](http://www.mozilla.org/en-US/firefox/new/)
 
 ## PHPStorm Configuration
+Install [Drupal hook autocompletion](https://drupal.org/project/phpstorm-templates)
+
 TODO: Install Drupal flavored PHP Code Sniffer via Homebrew.
+
 TODO: Set up code style settings.

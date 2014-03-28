@@ -1,9 +1,9 @@
-* [WYSIWYG](#WYSIWYG)
-* [Custom Menus](#Custom-Menus)
-* [YouTube Embed](#YouTube-Embed)
-* [GeoLocation](#GeoLocation)
-* [Link Validation](#Link-Validation)
-* [URL Redirection](#URL-Redirection)
+* [WYSIWYG](#wysiwyg)
+* [Custom Menus](#custom-menus)
+* [YouTube Embed](#youtube-embed)
+* [GeoLocation](#geolocation)
+* [Link Validation](#link-validation)
+* [URL Redirection](#url-redirection)
 
 ### WYSIWYG
 #### ckeditor
