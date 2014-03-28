@@ -70,7 +70,7 @@ NameVirtualHost *:80
 sudo mv /private/etc/apache2/extra/httpd-vhosts.conf /private/etc/apache2/extra/httpd-vhosts.conf.bak
 ```
 ```bash
-ln -s /Users/$user/Projects/httpd-vhosts.conf /private/etc/apache2/extra/httpd-vhosts.conf
+sudo ln -s /Users/$user/Projects/httpd-vhosts.conf /private/etc/apache2/extra/httpd-vhosts.conf
 ```
 ```bash
 sudo apachectl restart
@@ -78,7 +78,13 @@ sudo apachectl restart
 
 #### Add entry to hosts file
 
-TODO: Setup hosts file
+```bash
+sudo nano /private/etc/hosts
+```
+Add the following line:
+```bash
+127.0.0.1 testsite.local
+```
 
 ## Theming
 
