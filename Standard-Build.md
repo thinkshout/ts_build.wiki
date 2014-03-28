@@ -1,4 +1,4 @@
-## Create a Local Drupal Build
+## Create a Local Drupal Build on OS X
 
 ```bash
 mysql -h localhost -u $dbuser -p
@@ -7,10 +7,10 @@ mysql -h localhost -u $dbuser -p
 CREATE DATABASE site
 ```
 ```bash
-mkdir site
+mkdir ~/Projects/site
 ```
 ```bash
-cd site
+cd ~/Projects/site
 ```
 ```bash
 git clone git@github.com:thinkshout/ts_build.git site_distro
@@ -40,9 +40,40 @@ cd site_distro
 ./scripts/build.sh ../drupal $dbuser $dbpass $dbname
 ```
 
-## System
+## Set up Apache / Host
 
-TODO: Setup vhosts for apache
+#### Create vhosts file
+```bash
+nano ~/Projects/httpd-vhosts.conf
+```
+```bash
+<Directory "/Users/$user/Sites/">
+    Options Indexes MultiViews
+    AllowOverride All
+    Order allow,deny
+    Allow from all
+</Directory>
+
+NameVirtualHost *:80
+
+<VirtualHost *:80>
+    DocumentRoot "/Users/$user/Projects/site/drupal"
+    ServerName site.local
+    ServerAlias www.site.local
+</VirtualHost>
+```
+
+#### Enable vhosts file
+```bash
+sudo mv /private/etc/apache2/extra/httpd-vhosts.conf /private/etc/apache2/extra/httpd-vhosts.conf.bak
+```
+```bash
+ln -s /Users/$user/Projects/httpd-vhosts.conf /private/etc/apache2/extra/httpd-vhosts.conf
+```
+```bash
+sudo apachectl restart
+```
+#### Add entry to hosts file
 
 TODO: Setup hosts file
 
