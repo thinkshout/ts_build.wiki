@@ -43,11 +43,12 @@ cd site_distro
 ## Set up Apache / Host
 
 #### Create vhosts file
+
 ```bash
 nano ~/Projects/httpd-vhosts.conf
 ```
 ```bash
-<Directory "/Users/$user/Sites/">
+<Directory "/Users/$user/Projects/">
     Options Indexes MultiViews
     AllowOverride All
     Order allow,deny
@@ -64,6 +65,7 @@ NameVirtualHost *:80
 ```
 
 #### Enable vhosts file
+
 ```bash
 sudo mv /private/etc/apache2/extra/httpd-vhosts.conf /private/etc/apache2/extra/httpd-vhosts.conf.bak
 ```
@@ -73,6 +75,7 @@ ln -s /Users/$user/Projects/httpd-vhosts.conf /private/etc/apache2/extra/httpd-v
 ```bash
 sudo apachectl restart
 ```
+
 #### Add entry to hosts file
 
 TODO: Setup hosts file
