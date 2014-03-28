@@ -1,1 +1,62 @@
-# Development Environment
+* [Development Environment Set Up](#Development-Environment-Set-Up)
+* [Software](#Software)
+* [PHPStorm Configuration](#PHPStorm-Configuration)
+
+## Development Environment Set Up
+
+#### Homebrew
+`ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"`
+#### Git
+`brew install git`
+#### Drush
+`brew install drush`
+#### Composer
+`brew install composer`
+#### LAMP
+`brew install php55`
+`brew install mysql`
+
+Or install [MAMP](http://www.mamp.info/en/).
+#### Xdebug
+`brew install php55-xdebug`
+
+####Ruby
+TODO:
+  Optional Ruby stack, needed for Jekyll and Compass
+  Ruby via RVM or RBENV.
+  brew install rbenv
+  or maybe RVM, but RBENV installs cleanly with Homebrew.
+  Set ruby version to 2.0.0p247
+  Gem install bundler
+  Gem install compass
+  brew install node
+
+## Software
+
+#### Editors
+##### [PHPStorm](http://www.jetbrains.com/phpstorm/)
+  Preferred IDE. Get license from Lev.
+  Also get [Drupal hook autocompletion](https://drupal.org/project/phpstorm-templates)
+##### [TextMate](http://macromates.com/)
+  Text editor with handy MarkDown preview.
+##### [Sublime Text](http://www.sublimetext.com/)
+
+#### Utilities
+##### [iTerm](http://iterm.sourceforge.net/)
+##### [HipChat](https://www.hipchat.com/)
+##### [Evernote](https://evernote.com/download/)
+##### [1Password](https://agilebits.com/onepassword)
+##### [Alfred](http://www.alfredapp.com/)
+##### [GitHub for Mac](http://mac.github.com/)
+##### [Harvest](http://www.getharvest.com/mac)
+##### [Sequel Pro](http://www.sequelpro.com/download)
+##### [Xcode](https://developer.apple.com/xcode/downloads/)
+##### [Google Drive](https://tools.google.com/dlpage/drive/)
+
+#### Browsers
+##### [Chrome](https://www.google.com/intl/en/chrome/browser/)
+##### [Firefox](http://www.mozilla.org/en-US/firefox/new/)
+
+## PHPStorm Configuration
+TODO: Install Drupal flavored PHP Code Sniffer via Homebrew.
+TODO: Set up code style settings.

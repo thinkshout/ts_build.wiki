@@ -1,5 +1,3 @@
-# Preferred Modules
-
 * [WYSIWYG](#WYSIWYG)
 * [Custom Menus](#Custom-Menus)
 * [YouTube Embed](#YouTube-Embed)

@@ -1,4 +1,4 @@
-# ThinkShout Developer Wiki
+## ThinkShout Developer Wiki
 
 * [Development Environment](Development-Environment)
 * [Conventions and Standards](Conventions-and-Standards)
