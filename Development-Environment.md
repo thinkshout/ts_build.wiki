@@ -2,6 +2,8 @@
 * [Software](#software)
 * [PHPStorm Configuration](#phpstorm-configuration)
 
+See also: http://thinkshout.com/blog/2013/01/gabe/drupal-development-la-thinkshout-setting-your-environment/
+
 ## Development Environment Set Up
 
 #### Homebrew

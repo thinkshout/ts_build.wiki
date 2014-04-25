@@ -1,3 +1,5 @@
+@todo Details on setting up Pantheon and making first push to Pantheon.
+
 ## Create a Local Drupal Build on OS X
 
 ```bash
