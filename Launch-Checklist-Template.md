@@ -16,6 +16,16 @@ This is meant to be a complete list, and may not be relevant for all sites. Feel
 - [ ] Confirm access to DNS control
 - [ ] Update DNS to IP listed in Pantheon control panel. [Pantheon Article](http://helpdesk.getpantheon.com/customer/portal/articles/385443#verifying-your-ssl-ip)
 
+### Domain related information to gather
+
+- Domain registration. (Where is it registered? Does it need to move to a different registrar?)
+- Email. (Where is email hosted? Will the site launch affect email routing and delivery?)
+- DNS. (Where is DNS handled? Do we update DNS at current DNS host, or use new DNS servers? Record anything special about current DNS entries.)
+- Subdomains. (Are there any subdomains used for separate things?)
+- Additional domains. (.net, .org, .info, etc.)
+- SSL. (Is SSL currently in use? Use existing cert? New cert needed?)
+- Outside services. (Do any outside services care about where the domain is hosted? e.g. signatures from server, or special key.)
+
 ### Other examples, for reference
 
 - [GivingForum RA Launch Steps](https://docs.google.com/a/thinkshout.com/document/d/114z5L8i0LisJbdcWSv2v94njbkoxjhBQniCNugTGNgA/edit)
