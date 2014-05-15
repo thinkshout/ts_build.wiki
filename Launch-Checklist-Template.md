@@ -1,11 +1,12 @@
 This is meant to be a complete list, and may not be relevant for all sites. Feel free to add items that come up.
 
+- [ ] Obtain SSL certificate. (Usually requires participation of the client.)
 - [ ] Run final migration.
 - [ ] Google analytics in settings.php.
 - [ ] Disable Dev modules.
 - [ ] Turn off error reporting.
 - [ ] Set caching and and performance settings.
-- [ ] Enable Redis Cache
+- [ ] Enable Redis Cache.
 - [ ] Enable New Relic.
 - [ ] Pro Account on Pantheon.
 - [ ] Add domains to Pantheon.
