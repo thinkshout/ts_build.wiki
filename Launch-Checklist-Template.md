@@ -27,6 +27,10 @@ This is meant to be a complete list, and may not be relevant for all sites. Feel
 - SSL. (Is SSL currently in use? Use existing cert? New cert needed?)
 - Outside services. (Do any outside services care about where the domain is hosted? e.g. signatures from server, or special key.)
 
+## Client communication
+
+- Pantheon cost monthly: $100 for pro account + $30 for SSL ability.
+
 ### Other examples, for reference
 
 - [GivingForum RA Launch Steps](https://docs.google.com/a/thinkshout.com/document/d/114z5L8i0LisJbdcWSv2v94njbkoxjhBQniCNugTGNgA/edit)
