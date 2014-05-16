@@ -2,6 +2,7 @@ This is meant to be a complete list, and may not be relevant for all sites. Feel
 
 - [ ] Obtain SSL certificate. (Usually requires participation of the client.)
 - [ ] Run final migration.
+- [ ] Confirm payment processor is set to live mode.
 - [ ] Google analytics in settings.php.
 - [ ] Disable Dev modules.
 - [ ] Turn off error reporting.
