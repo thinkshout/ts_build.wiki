@@ -4,6 +4,7 @@ This is meant to be a complete list, and may not be relevant for all sites. Feel
 - [ ] Run final migration.
 - [ ] Confirm payment processor is set to live mode.
 - [ ] Google analytics in settings.php.
+- [ ] Mailchimp, Mandrill, Mollom configured for live, in settings.php.
 - [ ] Disable Dev modules.
 - [ ] Turn off error reporting.
 - [ ] Set caching and and performance settings.
