@@ -10,14 +10,14 @@ This is meant to be a complete list, and may not be relevant for all sites. Feel
 - [ ] Set caching and and performance settings.
 - [ ] Enable Redis Cache.
 - [ ] Enable New Relic.
-- [ ] Pro Account on Pantheon.
+- [ ] Pro Account on Pantheon. (CLIENT)
 - [ ] Add domains to Pantheon.
 - [ ] Enable SSL on Pantheon.
 - [ ] Test redirect code on live environment, by updating local hosts file.
 - [ ] Add redirects from page of old site in settings.php
 - [ ] Schedule backups
-- [ ] Confirm access to DNS control
-- [ ] Update DNS to IP listed in Pantheon control panel. [Pantheon Article](http://helpdesk.getpantheon.com/customer/portal/articles/385443#verifying-your-ssl-ip)
+- [ ] Confirm access to DNS control (CLIENT)
+- [ ] Update DNS to IP listed in Pantheon control panel. (CLIENT) [Pantheon Article](http://helpdesk.getpantheon.com/customer/portal/articles/385443#verifying-your-ssl-ip)
 
 ### Domain related information to gather
 
