@@ -21,6 +21,8 @@ This is meant to be a complete list, and may not be relevant for all sites. Feel
 
 ### Domain related information to gather
 
+Domain registration, DNS, Email, etc. is in the realm of the client or their sysamdin, not ThinkShout. This information is mainly so that we know where we fit in, and so the client is clear on what they need to do.
+
 - Domain registration. (Where is it registered? Does it need to move to a different registrar?)
 - Email. (Where is email hosted? Will the site launch affect email routing and delivery?)
 - DNS. (Where is DNS handled? Do we update DNS at current DNS host, or use new DNS servers? Record anything special about current DNS entries.)
