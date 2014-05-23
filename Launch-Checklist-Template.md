@@ -1,5 +1,11 @@
 This is meant to be a complete list, and may not be relevant for all sites. Feel free to add items that come up.
 
+### Around a week before launch
+
+- [ ] Lower TTL time to an hour or so, so that DNS updates will be quick.
+
+### The rest of the tasks
+
 - [ ] Obtain SSL certificate. (Usually requires participation of the client.)
 - [ ] Run final migration.
 - [ ] Confirm payment processor is set to live mode.
