@@ -41,53 +41,6 @@ cd site_distro
 ```bash
 ./scripts/build.sh ../drupal $dbuser $dbpass $dbname
 ```
-
-## Set up Apache / Host
-
-#### Create vhosts file
-
-```bash
-nano ~/Projects/httpd-vhosts.conf
-```
-```bash
-<Directory "/Users/$user/Projects/">
-    Options Indexes MultiViews
-    AllowOverride All
-    Order allow,deny
-    Allow from all
-</Directory>
-
-NameVirtualHost *:80
-
-<VirtualHost *:80>
-    DocumentRoot "/Users/$user/Projects/site/drupal"
-    ServerName site.local
-    ServerAlias www.site.local
-</VirtualHost>
-```
-
-#### Enable vhosts file
-
-```bash
-sudo mv /private/etc/apache2/extra/httpd-vhosts.conf /private/etc/apache2/extra/httpd-vhosts.conf.bak
-```
-```bash
-sudo ln -s /Users/$user/Projects/httpd-vhosts.conf /private/etc/apache2/extra/httpd-vhosts.conf
-```
-```bash
-sudo apachectl restart
-```
-
-#### Add entry to hosts file
-
-```bash
-sudo nano /private/etc/hosts
-```
-Add the following line:
-```bash
-127.0.0.1 site.local
-```
-
 ## Theming
 
 Install Zen base theme.
