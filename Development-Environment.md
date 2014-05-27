@@ -1,12 +1,8 @@
-* [Development Environment Set Up](#development-environment-set-up)
-* [Software](#software)
-* [PHPStorm Configuration](#phpstorm-configuration)
-
 See also: http://thinkshout.com/blog/2013/01/gabe/drupal-development-la-thinkshout-setting-your-environment/
 
-## Development Environment Set Up
+## Install required packages via HomeBrew
 
-#### Homebrew
+#### First, Homebrew
 ```bash
 ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"`
 ```
@@ -26,6 +22,7 @@ brew install composer
 ```bash
 brew install php55
 ```
+
 ```bash
 brew install mysql
 ```
@@ -39,7 +36,56 @@ brew install php55-xdebug
 ```bash
 brew install drupal-code-sniffer
 ```
-####Ruby
+
+## Set up Apache VHosts
+
+#### Create vhosts file
+
+```bash
+nano ~/Sites/httpd-vhosts.conf
+```
+```bash
+<Directory "/Users/$user/Sites/">
+    Options Indexes MultiViews
+    AllowOverride All
+    Order allow,deny
+    Allow from all
+</Directory>
+
+NameVirtualHost *:80
+
+<VirtualHost *:80>
+    DocumentRoot "/Users/$user/Sites/site/drupal"
+    ServerName site.local
+    ServerAlias www.site.local
+</VirtualHost>
+```
+
+#### Enable vhosts file
+
+```bash
+sudo mv /private/etc/apache2/extra/httpd-vhosts.conf /private/etc/apache2/extra/httpd-vhosts.conf.bak
+```
+
+```bash
+sudo ln -s /Users/$user/Projects/httpd-vhosts.conf /private/etc/apache2/extra/httpd-vhosts.conf
+```
+
+```bash
+sudo apachectl restart
+```
+
+#### Add entry to hosts file
+
+```bash
+sudo nano /private/etc/hosts
+```
+Add the following line:
+```bash
+127.0.0.1 site.local
+```
+
+##Ruby
 TODO:
 
   Optional Ruby stack, needed for Jekyll and Compass
@@ -57,35 +103,3 @@ TODO:
   Gem install compass
 
   brew install node
-
-## Software
-
-#### Editors
-##### [PHPStorm](http://www.jetbrains.com/phpstorm/)
-  Preferred IDE for PHP development.
-##### [TextMate](http://macromates.com/)
-  Text editor with handy MarkDown preview.
-##### [Sublime Text](http://www.sublimetext.com/)
-
-#### Utilities
-##### [iTerm](http://iterm.sourceforge.net/)
-##### [HipChat](https://www.hipchat.com/)
-##### [Evernote](https://evernote.com/download/)
-##### [1Password](https://agilebits.com/onepassword)
-##### [Alfred](http://www.alfredapp.com/)
-##### [GitHub for Mac](http://mac.github.com/)
-##### [Harvest](http://www.getharvest.com/mac)
-##### [Sequel Pro](http://www.sequelpro.com/download)
-##### [Xcode](https://developer.apple.com/xcode/downloads/)
-##### [Google Drive](https://tools.google.com/dlpage/drive/)
-
-#### Browsers
-##### [Chrome](https://www.google.com/intl/en/chrome/browser/)
-##### [Firefox](http://www.mozilla.org/en-US/firefox/new/)
-
-## PHPStorm Configuration
-Install [Drupal hook autocompletion](https://drupal.org/project/phpstorm-templates)
-
-TODO: Set up PHP Code Sniffer.
-
-TODO: Set up code style settings.
