@@ -12,3 +12,5 @@ e.g. Check the object type, then add a condition for the salesforce ID.
       if ($query->objectType == 'Account') {
         $query->addCondition('Id', array('001E000000lq6B8IAI'));
       }
+
+Note that the value is in an array here because of issues with quoting condition values. This should maybe be fixed in the Salesforce module.
