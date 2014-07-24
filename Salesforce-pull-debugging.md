@@ -7,10 +7,12 @@
 Alternatively, comment out the condition in salesforce_pull_process_records(): if ($sf_object_updated > $entity_updated).
 
 4. To limit which records come in, implement hook_salesforce_query_alter().
-e.g. Check the object type, then add a condition for the salesforce ID.
+e.g. Check the object type, then add a condition for the salesforce ID. [Example on LAC](https://github.com/thinkshout/la-conservancy/blob/master/modules/custom/lac/lac_salesforce/lac_salesforce.module#L382)
 
-      if ($query->objectType == 'Account') {
-        $query->addCondition('Id', array('001E000000lq6B8IAI'));
-      }
+```php
+if ($query->objectType == 'Account') {
+  $query->addCondition('Id', array('001E000000lq6B8IAI'));
+}
+```
 
 Note that the value is in an array here because of issues with quoting condition values. This should maybe be fixed in the Salesforce module.
