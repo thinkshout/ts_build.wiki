@@ -4,7 +4,7 @@ See also: http://thinkshout.com/blog/2013/01/gabe/drupal-development-la-thinksho
 
 #### First, Homebrew
 ```bash
-ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"`
+ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
 ```
 #### Git
 ```bash
