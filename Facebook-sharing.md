@@ -11,10 +11,10 @@ Sample environment switching code:
 if (isset($_SERVER['PANTHEON_ENVIRONMENT'])) {
   // Only on live web environment.
   if ($_SERVER['PANTHEON_ENVIRONMENT'] == 'live') {
-    $app_id = '511365505666409';
+    $app_id = '555555555555555';
   }
   if ($_SERVER['PANTHEON_ENVIRONMENT'] == 'test') {
-    $app_id = '512047218931571';
+    $app_id = '444444444444444';
   }
 }
 ```
