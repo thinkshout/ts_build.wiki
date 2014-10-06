@@ -6,7 +6,7 @@
 
 Sample environment switching code:
 
-```
+```php
 <?php
 if (isset($_SERVER['PANTHEON_ENVIRONMENT'])) {
   // Only on live web environment.
