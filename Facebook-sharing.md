@@ -18,3 +18,5 @@ if (isset($_SERVER['PANTHEON_ENVIRONMENT'])) {
   }
 }
 ```
+
+Why? because sharer.php is dead. You have to use one of facebook's other apis, and the share dialog is one the easiest to implement, but still requires an app id. See https://developers.facebook.com/docs/sharing/reference/share-dialog
