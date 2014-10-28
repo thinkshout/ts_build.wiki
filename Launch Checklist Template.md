@@ -3,30 +3,30 @@ This is meant to be a complete list, and may not be relevant for all sites. Feel
 ### Around a week before launch
 
 - [ ] Lower TTL time to an hour or so, so that DNS updates will be quick.
-
-### The rest of the tasks
-
-- [ ] Add performance and analytics modules (Google analytics, Redis, entitycache, beancache, etc)
+- [ ] Pro Account on Pantheon (CLIENT)
+- [ ] Enable SSL on Pantheon [Pantheon Article](http://helpdesk.getpantheon.com/customer/portal/articles/385443#verifying-your-ssl-ip)
 - [ ] Obtain SSL certificate (CLIENT w/ developer and/or Pantheon help)
-- [ ] Run final migration
-- [ ] Confirm payment processor is set to live mode
-- [ ] Google analytics in settings.php
-- [ ] Mailchimp, Mandrill, Mollom, Salesforce and other 3rd party integrations configured for live, in settings.php
+- [ ] Add performance and analytics modules (Google analytics, Redis, entitycache, beancache, etc)
 - [ ] Disable Dev modules
 - [ ] Turn off error reporting
 - [ ] Check/update admin and default site email addresses
 - [ ] Set caching and and performance settings
 - [ ] Enable Redis Cache in Pantheon settings
 - [ ] Enable New Relic in Pantheon settings
-- [ ] Pro Account on Pantheon (CLIENT)
+- [ ] Schedule backups
+- [ ] Loadtest for clients that require it (requires many of the steps below to be complete)
+- [ ] Confirm access to DNS control (CLIENT)
+
+### Final launch items
+
+- [ ] Run final migration
+- [ ] Confirm payment processor is set to live mode
+- [ ] Google Analytics, Mailchimp, Mandrill, Mollom, Salesforce and other 3rd party integrations configured for live, in settings.php
 - [ ] Add domains to Pantheon
-- [ ] Enable SSL on Pantheon
 - [ ] Ensure that SSL is enforced site-wide, or at least on all payment related pages
 - [ ] Test redirect code on live environment, by updating local hosts file
 - [ ] Add redirects from pages of old site in settings.php
-- [ ] Schedule backups
-- [ ] Confirm access to DNS control (CLIENT)
-- [ ] Update DNS to IP or domain name listed in Pantheon control panel. (CLIENT) [Pantheon Article](http://helpdesk.getpantheon.com/customer/portal/articles/385443#verifying-your-ssl-ip)
+- [ ] Update DNS to IP (if using SSL) or domain name listed in Pantheon control panel (CLIENT) 
 
 ### Domain related information to gather
 
