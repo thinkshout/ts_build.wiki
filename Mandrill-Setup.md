@@ -13,3 +13,6 @@
 - Adjust settings at mandrillapp.com
   - Make sure sending options are consistent with Drupal's text format. https://mandrillapp.com/settings/sending-options
 - Mailsystem settings in Drupal, configure to send some mails through Mandrill.
+- Finish settings at mandrillapp.com/settings/sending-domains
+  - Verify live domain.
+  - Add SPF and DKIM records for sending domain.
