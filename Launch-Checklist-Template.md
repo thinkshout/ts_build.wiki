@@ -10,8 +10,9 @@ This is meant to be a complete list, and may not be relevant for all sites. Feel
 - [ ] Disable Dev modules
 - [ ] Turn off error reporting
 - [ ] Check/update admin and default site email addresses
-- [ ] Set caching and and performance settings
+- [ ] Set caching and and performance settings (see Pantheon status report for recommended settings)
 - [ ] Enable Redis Cache in Pantheon settings
+- [ ] Add redis settings to settings.php ([Pantheon Redis Instructions](http://www.getpantheon.com/docs/articles/sites/redis-as-a-caching-backend/))
 - [ ] Enable New Relic in Pantheon settings
 - [ ] Schedule backups
 - [ ] Loadtest for clients that require it (requires many of the steps below to be complete)
