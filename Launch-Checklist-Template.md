@@ -2,6 +2,7 @@ This is meant to be a complete list, and may not be relevant for all sites. Feel
 
 ### Around a week before launch
 
+- [ ] Ensure all modules, libraries, and themes are pegged to a specific version or commit.
 - [ ] Lower TTL time to an hour or so, so that DNS updates will be quick.
 - [ ] Pro Account on Pantheon (CLIENT)
 - [ ] Enable SSL on Pantheon [Pantheon Article](http://helpdesk.getpantheon.com/customer/portal/articles/385443#verifying-your-ssl-ip)
