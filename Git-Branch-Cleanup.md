@@ -5,7 +5,7 @@ Start in your main working copy.
 ## Find merged branches
 
 Have the branch checked out that you want to treat as canonical.
-The `-a` options lists all remote branches even if you haven't checked them out locally.
+The `-a` option lists all remote branches even if you haven't checked them out locally.
 
 ```
 git checkout develop
