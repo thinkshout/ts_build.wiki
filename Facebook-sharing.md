@@ -20,3 +20,8 @@ if (isset($_SERVER['PANTHEON_ENVIRONMENT'])) {
 ```
 
 Why? because sharer.php is dead. You have to use one of facebook's other apis, and the share dialog is one the easiest to implement, but still requires an app id. See https://developers.facebook.com/docs/sharing/reference/share-dialog
+
+### Update 2015-02-19
+
+- Sharer.php **was** documented as deprecated, such as https://developers.facebook.com/x/bugs/357750474364812/.
+- Sharer.php is now apparently **undeprecated**. See http://www.joshuawinn.com/facebooks-sharer-php-longer-deprecated-2014/
