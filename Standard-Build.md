@@ -3,16 +3,16 @@
 ## Create a Local Drupal Build on OS X
 
 ```bash
-mysql -h localhost -u $dbuser -p
+mysql -h localhost -u $dbuser -p $dbpass
 ```
 ```sql
-CREATE DATABASE site
+CREATE DATABASE site_distro
 ```
 ```bash
-mkdir ~/Projects/site
+mkdir ~/Projects/site_distro
 ```
 ```bash
-cd ~/Projects/site
+cd ~/Projects/site_distro
 ```
 ```bash
 git clone git@github.com:thinkshout/ts_build.git site_distro
@@ -39,7 +39,7 @@ sed -i '' 's/ts_build/site_distro/g' site_distro.profile
 cd site_distro
 ```
 ```bash
-./scripts/build.sh ../drupal $dbuser $dbpass $dbname
+./scripts/build.sh ../drupal $dbuser $dbpass site_distro
 ```
 ## Theming
 
