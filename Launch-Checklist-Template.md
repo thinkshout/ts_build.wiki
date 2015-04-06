@@ -16,6 +16,7 @@ This is meant to be a complete list, and may not be relevant for all sites. Feel
 - [ ] Add redis settings to settings.php ([Pantheon Redis Instructions](http://www.getpantheon.com/docs/articles/sites/redis-as-a-caching-backend/))
 - [ ] Enable New Relic in Pantheon settings
 - [ ] Schedule backups
+- [ ] Change admin password to something secure
 - [ ] Loadtest for clients that require it (requires many of the steps below to be complete)
 - [ ] Confirm access to DNS control (CLIENT)
 
