@@ -1,0 +1,60 @@
+#Project Foundation Guide
+
+## Project Prep
+* Go into the `project_name.install` file.
+    * Rename instances of ‘ts_build', and ’ThinkShout' with your project’s name.
+* Go into the `project_name.profile` file.
+    * Rename instances of ‘ts_build', and ’ThinkShout' with your project’s name.
+* Add module version information to `project_name.make` file.
+* Add .gitignore file to repo and include appropriate `libraries` and `module` directories to be ignored. 
+
+## Features and Configuration
+* Make a `project_common` Feature module.
+    * Add site wide configurations here.
+* Create a “Page” Content type, for Basic Pages.
+    * Create a `project_fields` Feature module to store field bases.
+    * Create a `project_page` Feature module to store field instances.
+* Add Menus, if necessary.
+    * Export new custom menus into `project_common` module
+
+## Migrate
+* Copy a content spreadsheet for your migration.
+* On Google spreadsheets, go to `File > Publish to the web…` and make sure your migration has access to the data.
+* Add a `site_migrate` module. (Model after another TS project, like reDesign)
+    * Configure to your project's name and mappings.
+    * In the site_content.module file (where `SITE_MIGRATE_SOURCE_URL` is defined), replace the tokenized portion of your google spreadsheet url with the one that currently exists.
+* Create an `includes` directory inside of your `site_migrate` module.
+    * Create a migration for Basic Pages, i.e. `MigrateBasicPages.inc`.
+        * Add appropriate mapping
+        * Go to path `admin/content/migrate` in your local dev environment, and migrate Basic Pages.
+    * Create a migration for Menu Links, i.e. `MigrateMenuLinks.inc`.
+        * Use a previous projects code to add proper mapping.
+        * Go back to your local environment and migrate the menu links.
+
+## 404 Page
+* If you’re using a migration, you can use it to create a basic 404 page. Or, you can create a new “page” content type.
+* Go into `admin/config/system/site-information`.
+* Add "404" to the default 404 settings.
+* Export `site_404` to `project_common` feature module.
+
+## Front/Home page
+* If you’re using a migration, you can use the “Menu Links” migration to create a front page. Or, you can create a new “Home” menu item with <front> as the Path.
+* Export `site_frontpage` to `project_common` feature module.
+
+## Set Custom Theme
+* Go into admin/appearance.
+    * Select “Enable and set default” on custom theme.
+    * Disable Bartik theme, if necessary.
+* Go into the `project_name.install` file.
+    * Add this to the bottom, just above `minimal_install()`: 
+```php
+// Set default theme.
+theme_enable(array(‘project_name’));
+theme_disable(array(‘bartik’));
+```
+* Export `admin_theme`, `theme_default`, and `node_admin_theme` strongarm variables to `project_common` feature module. 
+
+## Set Default Timezone
+* Go into the `project_name.install` file.
+    * Look for `// Set the timezone` and change the value, as necessary.
+* Export `date_default_timezone` strongarm variable to `project_common` feature module.
