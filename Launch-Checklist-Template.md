@@ -19,6 +19,7 @@ This is meant to be a complete list, and may not be relevant for all sites. Feel
 - [ ] Change admin password to something secure
 - [ ] Loadtest for clients that require it (requires many of the steps below to be complete)
 - [ ] Confirm access to DNS control (CLIENT)
+- [ ] Ensure client Typekit account has production domain in settings
 
 ### Final launch items
 
