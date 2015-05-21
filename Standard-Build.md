@@ -24,7 +24,7 @@ cd site_distro
 ./scripts/bootstrap.sh site_distro
 ```
 ```bash
-./scripts/build.sh ../drupal $dbuser $dbpass site_distro
+./scripts/build.sh ../drupal $dbuser $dbpass $dbname
 ```
 ## Theming
 
