@@ -1,5 +1,4 @@
-### Sign up!
-https://ngrok.com/
+Sign up at https://ngrok.com/.
 
 Run:
 `brew install ngrok`
