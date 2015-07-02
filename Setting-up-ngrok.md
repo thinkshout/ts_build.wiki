@@ -7,8 +7,8 @@ Follow any suggestions from brew.
 Run:
 `locate ngrok`
 
-Go to the path (in my case, it was /usr/bin) and: 
-'./ngrok authtoken YOUR_TOKEN_FROM_NGROK_DASHBOARD
+Go to the path (in my case, it was /usr/bin) and run: 
+`./ngrok authtoken YOUR_TOKEN_FROM_NGROK_DASHBOARD`
 
 Add this to httpd-vhosts.conf in your Sites folder:
 `<VirtualHost *:8080>   ServerName ngrok.io   ServerAlias *.ngrok.io   CustomLog "/Users/YOURCOMPUTERNAME/Sites/logs/dev-access_log" combinedmassvhost   ErrorLog "/Users/YOURCOMPUTERNAME/Sites/logs/dev-error_log"   VirtualDocumentRoot /Users/YOURCOMPUTERNAME/Sites/%0 </VirtualHost>`
