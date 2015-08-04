@@ -1,7 +1,7 @@
 Goals:
 
   - The build scripts for each project should be tracked in a separate project. 
-  - Each project should reuse the same build script. 
+  - Each project should reuse the same build (and deploy) script. 
   - Adding features to the build script should make them available to existing projects.
   - The build script should completely configure your local development for starting new projects and rebuilding existing projects
 
