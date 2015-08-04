@@ -18,3 +18,6 @@ Nice to have features:
   - Option to production db sync.
   - Front end build (rake/etc)
   - Verify build before deploy
+
+Ideas: 
+  - Installing a new site could be executing a shell script from github.
