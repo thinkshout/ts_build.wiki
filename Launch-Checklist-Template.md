@@ -3,23 +3,23 @@ This is meant to be a complete list, and may not be relevant for all sites. Feel
 ### Around a week before launch
 
 - [ ] Ensure all modules, libraries, and themes are pegged to a specific version or commit.
-- [ ] Lower TTL time to an hour or so, so that DNS updates will be quick.
+- [ ] Confirm access to DNS control (CLIENT)
+- [ ] Lower TTL time in DNS settings to an hour or so, so that DNS updates will be quick. (CLIENT)
 - [ ] Pro Account on Pantheon (CLIENT)
 - [ ] Enable SSL on Pantheon [Pantheon Article](http://helpdesk.getpantheon.com/customer/portal/articles/385443#verifying-your-ssl-ip)
 - [ ] Obtain SSL certificate (CLIENT w/ developer and/or Pantheon help)
-- [ ] Add performance and analytics modules (Google analytics, Redis, entitycache, beancache, etc)
+- [ ] Add performance and analytics modules (Google Analytics, Redis, entitycache, beancache, etc)
 - [ ] Disable Dev modules
 - [ ] Turn off error reporting
-- [ ] Check/update admin and default site email addresses
+- [ ] Check/update admin user and default site email addresses
+- [ ] Remove test accounts or ensure passwords are secure (including admin account)
 - [ ] Set caching and and performance settings (see Pantheon status report for recommended settings)
 - [ ] Enable Redis Cache in Pantheon settings
-- [ ] Add redis settings to settings.php ([Pantheon Redis Instructions](http://www.getpantheon.com/docs/articles/sites/redis-as-a-caching-backend/))
 - [ ] Enable New Relic in Pantheon settings
-- [ ] Schedule backups
-- [ ] Change admin password to something secure
+- [ ] Add redis settings to settings.php ([Pantheon Redis Instructions](http://www.getpantheon.com/docs/articles/sites/redis-as-a-caching-backend/)) and revise hard coded paths in settings.php from "sites/all/modules" to "profiles/PROFILENAME/modules/contrib".
+- [ ] Schedule backups in Pantheon
 - [ ] Loadtest for clients that require it (requires many of the steps below to be complete)
-- [ ] Confirm access to DNS control (CLIENT)
-- [ ] Ensure client Typekit account has production domain in settings
+- [ ] Ensure client Typekit (or other hosted fonts) account has production domain in settings
 
 ### Final launch items
 
