@@ -30,6 +30,7 @@ This is meant to be a complete list, and may not be relevant for all sites. Feel
 - [ ] Ensure that SSL is enforced site-wide, or at least on all payment related pages
 - [ ] Test redirect code on live environment, by updating local hosts file
 - [ ] Add redirects from pages of old site in settings.php
+- [ ] Remove sitewide password protection
 - [ ] Update DNS to IP (if using SSL) or domain name listed in Pantheon control panel (CLIENT) 
 
 ### Domain related information to gather
