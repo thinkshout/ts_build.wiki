@@ -6,8 +6,8 @@ This is meant to be a complete list, and may not be relevant for all sites. Feel
 - [ ] Confirm access to DNS control (CLIENT)
 - [ ] Lower TTL time in DNS settings to an hour or so, so that DNS updates will be quick. (CLIENT)
 - [ ] Pro Account on Pantheon (CLIENT)
-- [ ] Enable SSL on Pantheon [Pantheon Article](http://helpdesk.getpantheon.com/customer/portal/articles/385443#verifying-your-ssl-ip)
-- [ ] Obtain SSL certificate (CLIENT w/ developer and/or Pantheon help)
+- [ ] Enable SSL on [Pantheon](http://helpdesk.getpantheon.com/customer/portal/articles/385443#verifying-your-ssl-ip) or set up [Cloudflare](https://pantheon.io/docs/guides/ssl-with-cloudflare/) for free SSL.
+- [ ] Obtain SSL certificate (CLIENT w/ developer and/or Pantheon help) if not using Cloudflare.
 - [ ] Add performance and analytics modules (Google Analytics, Redis, entitycache, beancache, etc)
 - [ ] Disable Dev modules
 - [ ] Turn off error reporting
