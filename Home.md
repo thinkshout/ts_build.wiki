@@ -1,7 +1,7 @@
 ## ThinkShout Developer Wiki
 
 * [Development Environment](Development-Environment)
-* [Standard Build](Standard-Build)
+* [Project Foundation Guide](Project-Foundation-Guide)
 * [Conventions and Standards](Conventions-and-Standards)
 * [Preferred Modules](Preferred-Modules)
 
