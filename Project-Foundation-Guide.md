@@ -25,6 +25,7 @@ cd project_name; ./scripts/bootstrap.sh project_name
 ## Build a working site
 * Make a new MySQL database called `project_name`.
 * In `project_name`, `./scripts/build.sh ~/Sites/project_name mysql_user mysql_pass project_name`.
+* In `~/Sites/project_name`, modify .htaccess to uncomment `RewriteBase /`.
 
 ## Features and Configuration
 * Make a `project_common` Feature module.
