@@ -15,7 +15,13 @@ cd project_name; ./scripts/bootstrap.sh project_name
     * Rename instances of ‘ts_build', and ’ThinkShout' with your project’s name.
 * Add module version information to `project_name.make` file.
 * Add .gitignore file to repo and include appropriate `libraries` and `module` directories to be ignored. 
-
+* Go into the `project_name.install` file.
+    * Add this to the bottom, just above `minimal_install()`: 
+```php
+// Set default theme.
+theme_enable(array('project_name'));
+theme_disable(array('bartik'));
+```
 ## Add to GitHub
 * In `project_name`, `rm -rf .git` and `git init` and commit what you've done so far.
 * On the ThinkShout GitHub account, create a new repository.
@@ -62,13 +68,7 @@ cd project_name; ./scripts/bootstrap.sh project_name
 * Go into admin/appearance.
     * Select “Enable and set default” on custom theme.
     * Disable Bartik theme, if necessary.
-* Go into the `project_name.install` file.
-    * Add this to the bottom, just above `minimal_install()`: 
-```php
-// Set default theme.
-theme_enable(array('project_name'));
-theme_disable(array('bartik'));
-```
+
 * Export `admin_theme`, `theme_default`, and `node_admin_theme` strongarm variables to `project_common` feature module. 
 
 ## Set Default Timezone
