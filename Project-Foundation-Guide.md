@@ -16,6 +16,11 @@ cd project_name; ./scripts/bootstrap.sh project_name
 * Add module version information to `project_name.make` file.
 * Add .gitignore file to repo and include appropriate `libraries` and `module` directories to be ignored. 
 
+## Add to GitHub
+* In `project_name`, `rm -rf .git` and `git init` and commit what you've done so far.
+* On the ThinkShout GitHub account, create a new repository.
+* Push to the new repo you created on GitHub.
+
 ## Features and Configuration
 * Make a `project_common` Feature module.
     * Add site wide configurations here.
