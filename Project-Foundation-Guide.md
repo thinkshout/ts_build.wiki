@@ -66,8 +66,8 @@ cd project_name; ./scripts/bootstrap.sh project_name
     * Add this to the bottom, just above `minimal_install()`: 
 ```php
 // Set default theme.
-theme_enable(array(‘project_name’));
-theme_disable(array(‘bartik’));
+theme_enable(array('project_name'));
+theme_disable(array('bartik'));
 ```
 * Export `admin_theme`, `theme_default`, and `node_admin_theme` strongarm variables to `project_common` feature module. 
 
