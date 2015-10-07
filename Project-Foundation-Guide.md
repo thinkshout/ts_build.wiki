@@ -1,6 +1,14 @@
 #Project Foundation Guide
 
 ## Project Prep
+* Clone ts_build into a new project directory 
+```bash
+git clone git@github.com:thinkshout/ts_build.git project_name
+```
+* Run the bootstrap script to rename ts_build to your new distro name 
+```bash
+cd project_name; ./scripts/bootstrap.sh project_name
+```
 * Go into the `project_name.install` file.
     * Rename instances of ‘ts_build', and ’ThinkShout' with your project’s name.
 * Go into the `project_name.profile` file.
