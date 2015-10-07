@@ -15,7 +15,7 @@ cd project_name; ./scripts/bootstrap.sh project_name
     * Rename instances of ‘ts_build', and ’ThinkShout' with your project’s name.
 * Add module version information to `project_name.make` file.
 * Add .gitignore file to repo and include appropriate `libraries` and `module` directories to be ignored. 
-* In `project_name`, create a folder called themes/custom. Add https://www.drupal.org/project/basic to the custom folder and change "basic" and "Basic" to whatever you want to call your custom them. Consider naming this to avoid conflicts with `project_name`.
+* In `project_name`, create a folder called themes/custom. Add https://www.drupal.org/project/basic to the custom folder and where needed, change "basic" and "Basic" to whatever you want to call your custom them. Consider naming this to avoid conflicts with `project_name`.
 
 ## Add to GitHub
 * In `project_name`, `rm -rf .git` and `git init` and commit what you've done so far.
