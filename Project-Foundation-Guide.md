@@ -21,6 +21,10 @@ cd project_name; ./scripts/bootstrap.sh project_name
 * On the ThinkShout GitHub account, create a new repository.
 * Push to the new repo you created on GitHub.
 
+## Build a working site
+* Make a new MySQL database called `project_name`.
+* In `project_name`, `./scripts/build.sh ~/Sites/project_name mysql_user mysql_pass project_name`.
+
 ## Features and Configuration
 * Make a `project_common` Feature module.
     * Add site wide configurations here.
