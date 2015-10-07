@@ -24,8 +24,9 @@ cd project_name; ./scripts/bootstrap.sh project_name
 
 ## Build a working site
 * Make a new MySQL database called `project_name`.
-* In `project_name`, `./scripts/build.sh ~/Sites/project_name mysql_user mysql_pass project_name`. The script will generate a username and password for your first login. If you close the window, you `drush uli --uri=project_name.dev`.
+* In `project_name`, `./scripts/build.sh ~/Sites/project_name mysql_user mysql_pass project_name`. The script will generate a username and password for your first login.
 * In `~/Sites/project_name`, modify .htaccess to uncomment `RewriteBase /`.
+* If you've lost the login info, you can `drush uli --uri=project_name.dev`.
 
 ## Features and Configuration
 * Make a `project_common` Feature module.
