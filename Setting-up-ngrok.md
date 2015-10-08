@@ -1,4 +1,6 @@
-Sign up at https://ngrok.com/. Instructions and authtoken here: https://dashboard.ngrok.com/
+Sign up: https://ngrok.com/
+
+Instructions and authtoken: https://dashboard.ngrok.com/
 
 Run:
 ```sh
