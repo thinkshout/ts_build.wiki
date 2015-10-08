@@ -78,3 +78,20 @@ theme_disable(array('bartik'));
 * Go into the `project_name.install` file.
     * Look for `// Set the timezone` and change the value, as necessary.
 * Export `date_default_timezone` strongarm variable to `project_common` feature module.
+
+## WYSIWYG Config
+* Add ckeditor (revision 32f0973) by adding the following to to drupal-org.make:
+```
+; ckeditor
+;projects[ckeditor][version] = "1.17"
+; use latest dev commit due to https://www.drupal.org/node/2455391
+projects[ckeditor][download][type] = git
+projects[ckeditor][download][branch] = 7.x-1.x
+projects[ckeditor][download][revision] = 32f0973
+projects[ckeditor][subdir] = contrib
+```
+* In `admin/config/content/formats`, add the rich_text format.
+* At `admin/config/content/linkit`, add a linkit profile that will act on the rich_text format-enable node and taxonomy term search plugins. Choose "aliased".
+* Create a Content Authoring feature and save the WYSIWYG settings to that (check Strongarm variables).
+* Configure the ckeditor bar to include reasonable options.
+* Add media_ckeditor module to embed media images and files into the WYSIWYG.
