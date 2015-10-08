@@ -94,4 +94,4 @@ projects[ckeditor][subdir] = contrib
 * At `admin/config/content/linkit`, add a linkit profile that will act on the rich_text format-enable node and taxonomy term search plugins. Choose "aliased".
 * Create a Content Authoring feature and save the WYSIWYG settings to that (check Strongarm variables).
 * Configure the ckeditor bar to include reasonable options.
-* Add jquery_update and media_ckeditor modules to embed media images and files into the WYSIWYG.
+* Add media and media_ckeditor modules to embed media images and files into the WYSIWYG.
