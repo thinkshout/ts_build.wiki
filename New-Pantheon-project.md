@@ -1,4 +1,4 @@
-Create a new Site on Pantheon with Drupal 7 installed. Create a Multidev Environment and give the branch a descriptive name (example: base).
+Create a new Site on Pantheon with Drupal 7 installed.
 
 In the Sites version of the site you're working on, make sure all the changes you want are pushed.
 
