@@ -28,4 +28,7 @@ Connect to your server, and in `code/sites/default`, run:
 
 Click Visit Development Site and install your site with the correct profile and settings.
 
+For the database settings, check your dashboard. You'll need to enter the database name (pantheon), username (pantheon), password, server, and port.
+
 When you want to run deploy.sh again to commit more changes, you'll need to change from SFTP mode to Git mode.
+
