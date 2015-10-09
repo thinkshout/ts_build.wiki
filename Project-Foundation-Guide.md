@@ -95,3 +95,6 @@ projects[ckeditor][subdir] = contrib
 * Create a Content Authoring feature and save the WYSIWYG settings to that (check Strongarm variables).
 * Configure the ckeditor bar to include reasonable options.
 * Add media and media_ckeditor modules to embed media images and files into the WYSIWYG.
+
+## Set up a Pantheon project
+[Directions](https://github.com/thinkshout/ts_build/wiki/New-Pantheon-project) (in progress).
