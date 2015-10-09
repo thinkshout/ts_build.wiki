@@ -16,3 +16,6 @@ git add settings.php
 git commit -m "settings.php from default.settings.php"
 git push
 ```
+
+Go back to your working Projects directory and again run:  
+`./scripts/deploy.sh`
