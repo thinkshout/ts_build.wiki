@@ -20,8 +20,12 @@ git push
 Go back to your working Projects directory and again run:  
 `./scripts/deploy.sh`
 
-On your Pantheon dashboard on the Code page, click the Connection Info link next to Clear Caches. Grab the text in SFTP Command Line and paste it in your terminal. It should look something like:
+On your Pantheon dashboard on the Code page, change Connection Mode to SFTP, then click the Connection Info link next to Clear Caches. Grab the text in SFTP Command Line and paste it in your terminal. It should look something like:
 `sftp -o Port=2222 dev.[LOTS OF STUFF HERE].drush.in`
 
 Connect to your server, and in `code/sites/default`, run:
 `chmod 755 settings.php`
+
+Click Visit Development Site and install your site with the correct profile and settings.
+
+When you want to run deploy.sh again to commit more changes, you'll need to change from SFTP mode to Git mode.
