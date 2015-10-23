@@ -18,7 +18,7 @@ In /private/etc/hosts, set:
 `127.0.0.1 [SUBDOMAIN].ngrok.com`
 
 Then run:
-`ngrok http -hostname=[SUBDOMAIN].ngrok.io 80`
+`ngrok http -hostname=[SUBDOMAIN].ngrok.io 8080`
 
 Now install your build into ~/Sites/[SUBDOMAIN].ngrok.io.
 
