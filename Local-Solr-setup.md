@@ -1,0 +1,1 @@
+In ts_recipes: https://github.com/thinkshout/ts_recipes/tree/master/solr_local_install
