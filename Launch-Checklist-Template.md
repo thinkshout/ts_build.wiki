@@ -26,6 +26,7 @@ This is meant to be a complete list, and may not be relevant for all sites. Feel
 - [ ] Run final migration
 - [ ] Confirm payment processor is set to live mode
 - [ ] Google Analytics, Mailchimp, Mandrill, Mollom, Salesforce and other 3rd party integrations configured for live, in settings.php
+- [ ] Ensure [SPF and DKIM authentication are configured](https://mandrill.zendesk.com/hc/en-us/articles/205582267-About-SPF-and-DKIM#set-up-spf-and-dkim-for-your-sending-domains) for Mandrill email sending domain
 - [ ] Add domains to Pantheon
 - [ ] Ensure that SSL is enforced site-wide, or at least on all payment related pages
 - [ ] Test redirect code on live environment, by updating local hosts file
