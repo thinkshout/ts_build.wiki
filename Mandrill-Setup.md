@@ -15,4 +15,4 @@
 - Mailsystem settings in Drupal, configure to send some mails through Mandrill.
 - Finish settings at mandrillapp.com/settings/sending-domains
   - Verify live domain.
-  - Add SPF and DKIM records for sending domain.
+  - Add [SPF and DKIM records](https://mandrill.zendesk.com/hc/en-us/articles/205582267-About-SPF-and-DKIM#set-up-spf-and-dkim-for-your-sending-domains) for sending domain.
