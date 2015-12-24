@@ -10,6 +10,7 @@ This is meant to be a complete list, and may not be relevant for all sites. Feel
 - [ ] Obtain SSL certificate (CLIENT w/ developer and/or Pantheon help) if not using Cloudflare.
 - [ ] Add performance and analytics modules (Google Analytics, Redis, entitycache, beancache, etc.)
 - [ ] Add image optimization module ([tinypng_on_upload](https://www.drupal.org/project/tinypng_on_upload), [kraken](https://www.drupal.org/project/kraken), etc.)
+- [ ] Enable and configure [metatag](https://www.drupal.org/project/metatag) modules (metatag, metatag_opengraph, metatag_twitter_cards, etc.) 
 - [ ] Disable Dev modules
 - [ ] Turn off error reporting
 - [ ] Check/update admin user and default site email addresses
