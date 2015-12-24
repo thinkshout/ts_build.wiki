@@ -8,7 +8,8 @@ This is meant to be a complete list, and may not be relevant for all sites. Feel
 - [ ] Pro Account on Pantheon (CLIENT)
 - [ ] Enable SSL on [Pantheon](http://helpdesk.getpantheon.com/customer/portal/articles/385443#verifying-your-ssl-ip) or set up [Cloudflare](https://pantheon.io/docs/guides/ssl-with-cloudflare/) for free SSL.
 - [ ] Obtain SSL certificate (CLIENT w/ developer and/or Pantheon help) if not using Cloudflare.
-- [ ] Add performance and analytics modules (Google Analytics, Redis, entitycache, beancache, etc)
+- [ ] Add performance and analytics modules (Google Analytics, Redis, entitycache, beancache, etc.)
+- [ ] Add image optimization module ([tinypng_on_upload](https://www.drupal.org/project/tinypng_on_upload), [kraken](https://www.drupal.org/project/kraken), etc.)
 - [ ] Disable Dev modules
 - [ ] Turn off error reporting
 - [ ] Check/update admin user and default site email addresses
