@@ -7,6 +7,7 @@
 ##### [Atom.io](https://atom.io/)
 
 #### Utilities
+##### [oh-my-zsh](http://ohmyz.sh/) - If you're using zsh rather than bash
 ##### [iTerm](http://iterm.sourceforge.net/)
 ##### [Slack](https://slack.com/)
 ##### [Evernote](https://evernote.com/download/)
