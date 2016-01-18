@@ -4,10 +4,11 @@
 ##### [TextMate](http://macromates.com/)
   Text editor with handy MarkDown preview.
 ##### [Sublime Text](http://www.sublimetext.com/)
+##### [Atom.io](https://atom.io/)
 
 #### Utilities
 ##### [iTerm](http://iterm.sourceforge.net/)
-##### [HipChat](https://www.hipchat.com/)
+##### [Slack](https://slack.com/)
 ##### [Evernote](https://evernote.com/download/)
 ##### [1Password](https://agilebits.com/onepassword)
 ##### [Alfred](http://www.alfredapp.com/)
@@ -23,7 +24,3 @@
 
 ## PHPStorm Configuration
 Install [Drupal hook autocompletion](https://drupal.org/project/phpstorm-templates)
-
-TODO: Set up PHP Code Sniffer.
-
-TODO: Set up code style settings.
