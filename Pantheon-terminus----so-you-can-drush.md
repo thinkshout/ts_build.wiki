@@ -1,8 +1,8 @@
 Install terminus with composer:  
 `composer global require pantheon-systems/terminus`
 
-(If you haven't installed any global composer packages yet, make sure this is in your `~/.zshrc`:  
-`export PATH=~/.composer/vendor/bin:$PATH`)
+If you haven't installed any global composer packages yet, make sure this is in your `~/.zshrc`:  
+`export PATH=~/.composer/vendor/bin:$PATH`
 
 `terminus auth login`
 
