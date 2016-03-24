@@ -1,5 +1,4 @@
-Install terminus: 
-```curl https://github.com/pantheon-systems/terminus/releases/download/0.11.0/terminus.phar -L -o /usr/local/bin/terminus && chmod +x /usr/local/bin/terminus```
+Install terminus with composer.
 
 `terminus auth login`
 
