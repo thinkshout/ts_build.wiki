@@ -1,3 +1,5 @@
+Note: The environment_setup.sh script does this for you.
+
 If you don't have it, install terminus with composer:
 `composer global require pantheon-systems/terminus`
 
@@ -6,7 +8,7 @@ If you haven't installed any global composer packages yet, make sure this is in 
 
 `terminus auth login`
 
-Type in your pantheon email and password. 
+Follow the directions provided to obtain your machine token. 
 
 `terminus sites aliases`
 
@@ -19,3 +21,5 @@ Replace site-name with the site, and dev with whatever particular branch of the 
 Some drush commands will give you weird php errors unless you add `--strict=0` at the end.
 
 (Many thanks to Jaymz for figuring a lot of this out somehow.)
+
+You can find additional Terminus examples here: https://gist.github.com/Greg-Boggs/26a9545e5344d62f8a8e
