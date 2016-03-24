@@ -18,4 +18,4 @@ Replace site-name with the site, and dev with whatever particular branch of the 
 
 Some drush commands will give you weird php errors unless you add `--strict=0` at the end.
 
-(Many thanks to Jaymz, who is quoted here almost verbatim.)
+(Many thanks to Jaymz for figuring a lot of this out somehow.)
