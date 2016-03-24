@@ -1,4 +1,5 @@
-Install terminus with composer.
+Install terminus with composer:
+`composer global require pantheon-systems/terminus`
 
 `terminus auth login`
 
