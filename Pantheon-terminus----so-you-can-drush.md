@@ -1,4 +1,4 @@
-Install terminus with composer:  
+If you don't have it, install terminus with composer:
 `composer global require pantheon-systems/terminus`
 
 If you haven't installed any global composer packages yet, make sure this is in your `~/.zshrc`:  
