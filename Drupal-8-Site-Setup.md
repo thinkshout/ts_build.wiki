@@ -37,4 +37,7 @@ Add modules to composer.json like so:
     * Select “Enable and set default” on custom theme.
 
 ### Set default time zone
-admin/config/regional/settings
+Set at admin/config/regional/settings
+
+### WYSIWYG config
+Add text formats at admin/config/content/formats/manage/add
