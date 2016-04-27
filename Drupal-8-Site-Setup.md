@@ -1,5 +1,22 @@
 ### Set up Robo like NCYL did
 
+### Add modules
+Add modules to composer.json like so:
+```
+    "require": {
+        "composer/installers": "^1.0.21",
+        "wikimedia/composer-merge-plugin": "~1.3",
+        "drush/drush": "~8.0",
+        "drupal/console": "~0.10",
+        "drupal/core": "8.1.0",
+        "drupal/admin_toolbar": "8.1.14",
+        "drupal/ctools": "8.3.0-alpha25",
+        "drupal/metatag": "8.1.0-beta7",
+        "drupal/pathauto": "8.1.0-alpha3",
+        "drupal/simple_sitemap": "8.2.2",
+        "drupal/adminimal_theme": "^8.1"
+    },
+```
 ### 404 Page
 * If you’re using a migration, you can use it to create a basic 404 page. Or, you can create a new item with the “page” content type. Either way, set the URL to something like 404 or 404-error.
 * After you've created a page that maps to the URL "404" (or similar), go into `admin/config/system/site-information`.
