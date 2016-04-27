@@ -1,5 +1,9 @@
 ### Set up Robo like NCYL did
 
+### Set up like Fighting Censorship did
+Alternatively, you can use the process detailed in this site's README.md:
+https://github.com/thinkshout/fightcensorship/
+
 ### Add modules
 Add modules to composer.json like so:
 ```
