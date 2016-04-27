@@ -31,4 +31,4 @@ Add modules to composer.json like so:
 * Add "404" (or the URL you used) to the default 404 settings.
 
 ### Front/Home page
-* If you’re using a migration, you can use the “Menu Links” migration to create a front page. Or, you can create a new “Home” menu item with `<front>` as the Path.
+* Create a new “Home” menu item with `<front>` as the Path.
