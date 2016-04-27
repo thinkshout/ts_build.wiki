@@ -31,4 +31,10 @@ Add modules to composer.json like so:
 * Add "404" (or the URL you used) to the default 404 settings.
 
 ### Front/Home page
-* Create a new “Home” menu item with `<front>` as the Path.
+
+### Set Custom Theme
+* Go into admin/appearance.
+    * Select “Enable and set default” on custom theme.
+
+### Set default time zone
+admin/config/regional/settings
