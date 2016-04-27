@@ -4,6 +4,10 @@
 Alternatively, you can use the process detailed in this site's README.md:
 https://github.com/thinkshout/fightcensorship/
 
+### File-based config
+To save config changes automagically, use the following for sites/default/config/config.services.yml and sites/default/settings.php:
+https://gist.github.com/Greg-Boggs/cfa837b4efddf268916ba30ac07d9a8d#file-config-services-yml
+
 ### Add modules
 Add modules to composer.json like so:
 ```
