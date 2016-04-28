@@ -41,3 +41,8 @@ Set at admin/config/regional/settings
 
 ### WYSIWYG config
 Add text formats at admin/config/content/formats/manage/add
+
+### Create a custom block
+Make a new module (`drupal generate:module` if drupal console is working for you).
+
+In the .module file, add code like the following: https://www.drupal.org/node/2101565
