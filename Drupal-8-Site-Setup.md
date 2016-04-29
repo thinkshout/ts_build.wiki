@@ -46,3 +46,6 @@ Add text formats at admin/config/content/formats/manage/add
 Make a new module (`drupal generate:module` if drupal console is working for you).
 
 In the .module file, add code like the following: https://www.drupal.org/node/2101565
+
+### Place blocks
+At admin/structure/block, click Place Block in the region where you'd like the block to appear.
