@@ -51,4 +51,4 @@ In the .module file, add code like the following: https://www.drupal.org/node/21
 At admin/structure/block, click Place Block in the region where you'd like the block to appear.
 
 ### Making file-based config work on Pantheon
-After you push your changes (in Git mode), you'll need to change to SFTP mode (which makes your config folder writeable) and then `drush @pantheon.otf-fc.dev cr`.
+After you push your changes (in Git mode), you'll need to change to SFTP mode (which makes your config folder writeable) and then `drush @pantheon.[SITENAME].dev cr`.
