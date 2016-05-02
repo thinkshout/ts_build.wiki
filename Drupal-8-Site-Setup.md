@@ -52,3 +52,6 @@ At admin/structure/block, click Place Block in the region where you'd like the b
 
 ### Making file-based config work on Pantheon
 After you push your changes (in Git mode), you'll need to change to SFTP mode (which makes your config folder writeable) and then `drush @pantheon.[SITENAME].dev cr`.
+
+### Make titles configurable
+Enable the contrib Title module. The checkbox to make titles for a given content type configurable in the UI is at the bottom of admin/structure/types/manage/page.
