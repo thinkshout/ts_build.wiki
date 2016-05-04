@@ -55,3 +55,10 @@ After you push your changes (in Git mode), you'll need to change to SFTP mode (w
 
 ### Make titles configurable
 Enable the contrib Title module. The checkbox to make titles for a given content type configurable in the UI is at the bottom of admin/structure/types/manage/page.
+
+### Translation
+Enable the Language, Content Translation, Interface Translation, and Configuration Translation modules.
+
+Add languages at admin/config/regional/language.
+
+Enable translation for various entity types at admin/config/regional/content-language.
