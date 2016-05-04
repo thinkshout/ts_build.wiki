@@ -31,6 +31,37 @@ Add modules to composer.json like so:
 * Add "404" (or the URL you used) to the default 404 settings.
 
 ### Front/Home page
+You can add a page and then set that node id as your default home page.
+
+If you choose not to, you can get rid of the default home page content by making the following changes in config/views.view.frontpage.yml:
+```
+-          content: 'No front page content has been created yet.'
++          content: ''
+```
+
+```
+        node_listing_empty:
+          admin_label: ''
+          empty: true
+          field: node_listing_empty
+          group_type: group
+          id: node_listing_empty
+          label: ''
+          relationship: none
+          table: node
+          plugin_id: node_listing_empty
+          entity_type: node
+```
+
+```
+-          title: 'Welcome to [site:name]'
++          title: ''
+```
+
+```
+        page_1: page_1
+```
+
 
 ### Set Custom Theme
 * Go into admin/appearance.
