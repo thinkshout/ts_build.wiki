@@ -64,3 +64,5 @@ Add languages at admin/config/regional/language.
 Set up language detection at admin/config/regional/language/detection.
 
 Enable translation for various entity types at admin/config/regional/content-language.
+
+Add a Language Switcher block, if you want one.
