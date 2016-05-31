@@ -32,6 +32,7 @@ Add modules to composer.json like so:
 
 ### Favicon
 This is under Appearance Settings.
+admin/appearance/settings
 
 ### Front/Home page
 You can add a page and then set that node id as your default home page.
