@@ -30,6 +30,9 @@ Add modules to composer.json like so:
 * After you've created a page that maps to the URL "404" (or similar), go into `admin/config/system/site-information`.
 * Add "404" (or the URL you used) to the default 404 settings.
 
+### Favicon
+This is under Appearance Settings.
+
 ### Front/Home page
 You can add a page and then set that node id as your default home page.
 
