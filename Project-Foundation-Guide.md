@@ -7,7 +7,7 @@ git clone git@github.com:thinkshout/ts_build.git project_name
 ```
 * Run the bootstrap script to rename ts_build to your new distro name 
 ```bash
-cd project_name; ./scripts/bootstrap.sh project_name
+cd project_name; composer install; ./scripts/bootstrap.sh project_name
 ```
 * Go into the `settings/config.sh` file.
     * Alter ‘PROJECT=ts_build' to match your project’s name ‘PROJECT=project_name'.
