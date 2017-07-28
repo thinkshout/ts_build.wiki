@@ -6,8 +6,8 @@ This is meant to be a complete list, and may not be relevant for all sites. Feel
 - [ ] Confirm access to DNS control (CLIENT)
 - [ ] Lower TTL time in DNS settings to an hour or so, so that DNS updates will be quick. (CLIENT)
 - [ ] Pro Account on Pantheon (CLIENT)
-- [ ] Enable SSL on [Pantheon](http://helpdesk.getpantheon.com/customer/portal/articles/385443#verifying-your-ssl-ip) or set up [Cloudflare](https://pantheon.io/docs/guides/ssl-with-cloudflare/) for free SSL.
-- [ ] Obtain SSL certificate (CLIENT w/ developer and/or Pantheon help) if not using Cloudflare.
+- [ ] Enable SSL on [Pantheon](https://pantheon.io/docs/https/).
+- [ ] Obtain SSL certificate (CLIENT w/ developer and/or Pantheon help) if not using Pantheon's free SSL.
 - [ ] Add performance and analytics modules (Google Analytics, etc.)
 - [ ] Add image optimization module ([ewww](https://wordpress.org/plugins/ewww-image-optimizer/), etc.)
 - [ ] Enable and configure SEO [Yoast](https://wordpress.org/plugins/wordpress-seo/) plugins. 
@@ -18,7 +18,7 @@ This is meant to be a complete list, and may not be relevant for all sites. Feel
 - [ ] Set caching and and performance settings (see Pantheon status report for recommended settings)
 - [ ] Enable Redis Cache in Pantheon settings
 - [ ] Enable New Relic in Pantheon settings
-- [ ] Add redis settings to settings.php ([Pantheon Redis Instructions](http://www.getpantheon.com/docs/articles/sites/redis-as-a-caching-backend/)) and revise hard coded paths in settings.php from "sites/all/modules" to "profiles/PROFILENAME/modules/contrib".
+- [ ] Add redis settings ([Pantheon Redis instructions for WordPress](https://pantheon.io/docs/wordpress-redis/))
 - [ ] Schedule backups in Pantheon
 - [ ] Loadtest for clients that require it (requires many of the steps below to be complete)
 - [ ] Ensure client Typekit (or other hosted fonts) account has production domain in settings
