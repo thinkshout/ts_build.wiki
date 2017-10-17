@@ -22,6 +22,7 @@ This is meant to be a complete list, and may not be relevant for all sites. Feel
 - [ ] Schedule backups in Pantheon
 - [ ] Loadtest for clients that require it (requires many of the steps below to be complete)
 - [ ] Ensure client Typekit (or other hosted fonts) account has production domain in settings
+- [ ] Configure url redirects to force a specific domain (www.thinkshout.com vs thinkshout.com) and SSL
 
 ### Final launch items
 
